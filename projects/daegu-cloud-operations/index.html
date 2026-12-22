@@ -39,7 +39,7 @@
   <div class="cbody">
     <article>
       <section class="blk" id="summary" aria-labelledby="sum-h">
-        <div class="card sum"><div class="sum-h"><h2 id="sum-h">30초 요약</h2><span>상황 · 과제 · 행동 · 결과</span></div>
+        <div class="card sum"><div class="sum-h"><h2 id="sum-h">요약</h2><span>상황 · 과제 · 행동 · 결과</span></div>
           <dl class="prr has-why"><div><dt><span class="sl">S</span>상황</dt><dd>OpenStack에서 VM Live Migration 중 Hang이 발생했고, 재시도하자 Pre-check 에러로 작업이 중단되었습니다.</dd></div><div><dt><span class="sl">T</span>과제</dt><dd>운영 환경 위험을 줄이면서 원인을 찾고, 같은 장애가 반복되지 않게 해야 했습니다.</dd></div><div><dt><span class="sl">A</span>행동</dt><dd>Neutron DB로 포트 상태를 확인하고 테스트 풀에서 먼저 재현한 뒤 조치했습니다. 이후 VIP 이전 원인을 분석해 pcs 클러스터 설정값을 수정했습니다.</dd></div><div class="res"><dt><span class="sl">R</span>결과</dt><dd>Live Migration이 정상 재개되었고, 설정 변경 후 같은 원인의 장애는 발생하지 않았습니다.</dd></div></dl>
         </div>
       </section>
@@ -65,7 +65,7 @@
 
     </article>
     <aside class="toc" aria-label="목차"><p>목차</p><ol>
-      <li><a href="#summary">30초 요약</a></li>
+      <li><a href="#summary">요약</a></li>
       <li><a href="#ev-migration"><span>01</span>Live Migration 장애</a></li><li><a href="#ev-vip"><span>02</span>재발 방지</a></li><li><a href="#ev-ansible"><span>03</span>테스트 환경 자동화</a></li>
       </ol></aside>
   </div>
