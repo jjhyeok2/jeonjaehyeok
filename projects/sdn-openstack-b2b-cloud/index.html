@@ -63,10 +63,7 @@
       </section>
 
       <section class="blk" id="ev-openstack" aria-labelledby="ev-openstack-h"><p class="num"><span>02</span>OpenStack 구축</p><h2 id="ev-openstack-h">컴퓨트·네트워크·인증을 구성했습니다</h2>
-        <dl class="star4 has-why"><div><dt><span class="sl">S</span>상황</dt><dd>서비스를 올릴 인프라가 필요하여 Openstack 클라우드 구축을 맡았습니다.</dd></div><div><dt><span class="sl">T</span>과제</dt><dd>컨트롤·컴퓨트·네트워크 노드를 나누어 구성하고, 프로젝트와 네트워크, 보안 그룹까지 서비스를 올릴 수 있게 준비해야 했습니다.</dd></div><div class="why"><dt><span class="sl">W</span>판단 근거</dt><dd><span class="ln">OpenStack은 여러 노드의 서비스가 서로 연동되는 구조이므로, 노드별 역할을 분리하고 공통 설정을 통일해 안정적인 운영 환경을 구축하기로 했습니다.</span></dd></div><div><dt><span class="sl">A</span>행동</dt><dd>글쓰기
-
-행동
-
+        <dl class="star4 has-why"><div><dt><span class="sl">S</span>상황</dt><dd>서비스를 올릴 인프라가 필요하여 Openstack 클라우드 구축을 맡았습니다.</dd></div><div><dt><span class="sl">T</span>과제</dt><dd>컨트롤·컴퓨트·네트워크 노드를 나누어 구성하고, 프로젝트와 네트워크, 보안 그룹까지 서비스를 올릴 수 있게 준비해야 했습니다.</dd></div><div class="why"><dt><span class="sl">W</span>판단 근거</dt><dd><span class="ln">OpenStack은 여러 노드의 서비스가 서로 연동되는 구조이므로, 노드별 역할을 분리하고 공통 설정을 통일해 안정적인 운영 환경을 구축하기로 했습니다.</span></dd></div><div><dt><span class="sl">A</span>행동</dt><dd>
 Nova, Neutron, Glance, Keystone, Horizon 등 OpenStack 주요 컴포넌트를 설치하고 연동하여 클라우드 인프라를 구축했습니다. 또한 OVN 기반 SDN 네트워크를 구성하고, 프로젝트 및 사용자 권한 설정부터 가상 네트워크 생성, 인스턴스 배포와 외부 통신까지 확인했습니다.</dd></div><div class="res"><dt><span class="sl">R</span>결과</dt><dd>Public 네트워크와 Private 네트워크를 분리한 OpenStack 환경을 구축하고, 인스턴스 배포 및 Floating IP를 통한 외부 통신이 정상적으로 이루어지는 것을 확인했습니다. 또한 보안 그룹을 적용해 서비스별 네트워크 접근을 제어할 수 있도록 구성했습니다.</dd></div></dl>
         <div class="viz tbl-wrap" style="margin-top:14px" role="region" aria-label="OpenStack 구성 요소" tabindex="0"><table class="tbl"><thead><tr><th scope="col">구성 요소</th><th scope="col">역할</th></tr></thead><tbody><tr><th scope="row">Nova</th><td data-label="역할">컴퓨팅 관리 (스케줄러·컨덕터·컴퓨트)</td></tr><tr><th scope="row">Neutron + OVN/OVS</th><td data-label="역할">네트워크 관리, 가상 네트워크 오버레이</td></tr><tr><th scope="row">Glance · Horizon</th><td data-label="역할">이미지 관리 · 웹 기반 대시보드</td></tr><tr><th scope="row">Keystone</th><td data-label="역할">인증 및 접근 관리</td></tr><tr><th scope="row">Security Group · Floating IP</th><td data-label="역할">트래픽 제어 · 외부 통신용 공인 IP 할당</td></tr></tbody></table></div>
       </section>
